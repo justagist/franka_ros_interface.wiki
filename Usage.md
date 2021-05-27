@@ -2,7 +2,7 @@
 
 ### The *franka.sh* environments
 
-Once the values are correctly modified in the `franka.sh` file, different environments can be set for controlling the robot by sourcing this file.
+Once the values are correctly modified in the `franka.sh` file (see [Installation](https://github.com/justagist/franka_ros_interface/wiki/Installation)), different environments can be set for controlling the robot by sourcing this file.
 
 - For instance, running `./franka.sh master` would start an environment assuming that the computer is directly connected to the robot (requires Real-Time kernel set up as described in the [FCI documentation][libfranka-doc]).
 - On the other hand, `./franka.sh remote` would start an environment assuming that the robot is not connected directly to the computer, but to another computer in the network (whose IP must be specified in *franka.sh*). This way, if the 'master' is connected to the robot and running the driver node (see below), the 'remote' can control the robot (**_no need for Real Time kernel!_**) as long as they are in the same network.
